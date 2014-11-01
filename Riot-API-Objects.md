@@ -75,7 +75,7 @@ Maps the ranked statistics for an individual champion, or the general statistics
 ### Fields
 1. `id`
 1. `name`
-1. `stats`: `AggregateStats`
+1. `stats`**:** `AggregateStats`
   
 ## Mastery
 WIP
@@ -136,7 +136,7 @@ Maps all general stats for all match types for an individual summoner
 ### Fields
 1. `stat_type`
 1. `wins`
-1. `stats`: `AggregateStats`
+1. `stats`**:** `AggregateStats`
 
 ## Timeline
 WIP
