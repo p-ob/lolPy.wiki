@@ -1,0 +1,1 @@
+lolPy implements the REST API methods given by RiotGames at developers.riotgames.com to retrieve data about the game League of Legends.
