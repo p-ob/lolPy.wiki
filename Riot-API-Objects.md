@@ -4,17 +4,9 @@ All Riot API objects come in the form of standards json objects (dictionaries in
 
 # Python Classes
 Every class has some sort of point in mapping the json objects into more explicit classes. They are as follows:
-## ChampionData
-Maps simple champion data
+## AggregateStats
+Maps the stats recorded by each match (used by `ChampionStats` and SummaryStats)
 ### Fields
-1. `id`
-1. `name`
-     
-## ChampionStats
-Maps the ranked statistics for an individual champion, or the general statistics on all champions, for a particular summoner
-### Fields
-1. `id`
-1. `name`
 1. `average_assists`
 1. `average_champions_killed`
 1. `average_combat_playerScore`
@@ -71,6 +63,19 @@ Maps the ranked statistics for an individual champion, or the general statistics
 1. `total_triple_kills`
 1. `total_turrets_killed`
 1. `total_unreal_kills`
+
+## ChampionData
+Maps simple champion data
+### Fields
+1. `id`
+1. `name`
+     
+## ChampionStats
+Maps the ranked statistics for an individual champion, or the general statistics on all champions, for a particular summoner
+### Fields
+1. `id`
+1. `name`
+1. `stats`
   
 ## Mastery
 WIP
@@ -131,62 +136,7 @@ Maps all general stats for all match types for an individual summoner
 ### Fields
 1. `stat_type`
 1. `wins`
-1. `average_assists`
-1. `average_champions_killed`
-1. `average_combat_playerScore`
-1. `average_node_capture`
-1. `average_node_capture_assist`
-1. `average_node_neutralize`
-1. `average_node_neutralize_assist`
-1. `average_num_deaths`
-1. `average_objective_player_score`
-1. `average_team_objective`
-1. `average_total_player_score`
-1. `bot_games_played`
-1. `killing_spree`
-1. `max_assists`
-1. `max_champions_killed`
-1. `max_combat_player_score`
-1. `max_largest_critical_strike`
-1. `max_largest_killing_spree`
-1. `max_node_capture`
-1. `max_node_capture_assist`
-1. `max_node_neutralize`
-1. `max_node_neutralize_assist`
-1. `max_num_deaths`
-1. `max_objective_player_score`
-1. `max_team_objective`
-1. `max_time_played`
-1. `max_time_spent_living`
-1. `max_total_player_score`
-1. `most_champion_kills_per_session`
-1. `most_spells_cast`
-1. `normal_games_played`
-1. `ranked_premade_games_played`
-1. `ranked_solo_games_played`
-1. `total_assits`
-1. `total_champion_kills`
-1. `total_damage_dealt`
-1. `total_damage_taken`
-1. `total_deaths_per_session`
-1. `total_double_kills`
-1. `total_first_blood`
-1. `total_gold_earned`
-1. `total_heal`
-1. `total_magic_damage_dealt`
-1. `total_minion_kills`
-1. `total_neutral_minions_killed`
-1. `total_node_capture`
-1. `total_node_neutralize`
-1. `total_penta_kills`
-1. `total_physical_damage_dealt`
-1. `total_quadra_kills`
-1. `total_sessions_lost`
-1. `total_sessions_played`
-1. `total_sessions_won`
-1. `total_triple_kills`
-1. `total_turrets_killed`
-1. `total_unreal_kills`
+1. `stats`
 
 ## Timeline
 WIP
