@@ -1,1 +1,1 @@
-Welcome to the lolPy wiki! (WIP)
+Welcome to the lolPy wiki!
