@@ -3,7 +3,7 @@ All Riot API objects come in the form of standards json objects (dictionaries in
 ***
 
 # Python Classes
-Every class has some sort of point in mapping the json objects into more explicit classes. They are as follows:
+Every class has some sort of point in mapping the json objects into more explicit classes. Assume all fields are of type `int` unless otherwise stated. They are as follows:
 ## AggregateStats
 Maps the stats recorded by each match (used by `ChampionStats` and SummaryStats)
 ### Fields
@@ -75,7 +75,7 @@ Maps the ranked statistics for an individual champion, or the general statistics
 ### Fields
 1. `id`
 1. `name`
-1. `stats`
+1. `stats`: `AggregateStats`
   
 ## Mastery
 WIP
@@ -136,7 +136,7 @@ Maps all general stats for all match types for an individual summoner
 ### Fields
 1. `stat_type`
 1. `wins`
-1. `stats`
+1. `stats`: `AggregateStats`
 
 ## Timeline
 WIP
