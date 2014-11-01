@@ -1,0 +1,1 @@
+To use lolPy, a valid API Key must be used and passed into `Client`. To retrieve one, simply go to [RiotGames' developer website](https://developer.riotgames.com) and log in. Your log in credentials are the same as your summoner name and password used to access League of Legends.
