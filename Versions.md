@@ -17,4 +17,4 @@ The last qualifiers simply imply that changes have been made, but nothing large 
 ***
 # Versions
 ## 1.0.2014.11.11
-First release of lolPy. Still not 100% complete, but most interesting information is retrievable and lolPy is effectively functional.
+First release of lolPy. Still not 100% complete, but most interesting information is retrievable and lolPy is effectively functional. Some json data has not been appropriately mapped, still treated as type `dict`.
