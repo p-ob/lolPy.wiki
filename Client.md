@@ -4,3 +4,7 @@ Client is the home for all method calls to the API. In order to use Client, a pe
 >    3. Region  
 
 With these three inputs, any method provided by RiotGames can be called.
+
+# Methods
+
+## ranked_match_history
