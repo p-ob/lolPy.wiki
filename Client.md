@@ -8,7 +8,12 @@ With these three inputs, any method provided by RiotGames can be called.
 # Methods
 
 ### ranked_match_history
+retrieves the last 10 ranked games stored by Riot; this is time sensitive and the number of games may dwindle as information is dropped from the servers
 ### recent_match_history
+retrieves the last 10 games, regardless of type. Same time sensitivity as above.
 ### ranked_stats
+retrieves all stats for ranked games in the form of champion statistics; also carries aggregate stats for all ranked games
 ### summary_stats
+retrieves all stats for all games, regardless of type. 
 ### change_search_parameters
+change the query, such as summoner name and region
