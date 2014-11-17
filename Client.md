@@ -6,7 +6,7 @@ Client is the home for all method calls to the API. In order to use Client, a pe
 With these three inputs, any method provided by RiotGames can be called.
 
 # Calling Client
-Here I assume you have installed lolPy to \PythonXX\Lib\site-packages so that you can simply do `import lolPy`. However, you can also install lolPy directly to your source code. I also assume that `key` is defined by you at this point, whether via File IO, hardcoding, or whatever manner you wish.
+Here I assume you have installed lolPy to \PythonXX\Lib\site-packages so that you can simply do `from lolPy import Client`. However, you can also install lolPy directly to your source code. I also assume that `key` is defined by you at this point, whether via File IO, hardcoding, or whatever manner you wish.
 
 `client = Client.Client("Dyrus", "na", key) # instantiates Client`  
 ` # now you can call any method in Client `  
