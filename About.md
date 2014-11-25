@@ -1,3 +1,3 @@
-lolPy implements the REST API methods given by RiotGames at https://developer.riotgames.com to retrieve data about the game League of Legends. It requires [restPy](https://github.com/p-ob/restPy) to function. Install into your PythonXX\Lib\site-packages folder to work.
+lolPy implements the REST API methods given by RiotGames at https://developer.riotgames.com to retrieve data about the game League of Legends. It requires [restPy](https://github.com/p-ob/restPy/wiki) to function. Install into your PythonXX\Lib\site-packages folder to work.
 
 It is created and maintained by Patrick O'Brien. If you have any questions or comments, please contact me at patrick.obrien91@gmail.com.
