@@ -9,13 +9,13 @@ Here I assume you have installed lolPy to \PythonXX\Lib\site-packages so that yo
 
 `client = RiotApiClient.RiotApiClient(key, "na") # instantiates RiotApiClient `  
 ` # now you can call any method in Client `  
-` player = client.search("drunk7irishman") `  
+` player = client.search(return_json=False, "drunk7irishman") `  
 ` matches = client.ranked_match_history() `
 
 # Methods
 
 ### search
-searches for a summoner in `region`
+searches for a summoner in `region`, or searches for up to 40 summoners. Note that other methods only work one summoner at a time, so `RiotApiClient.summoner` and `RiotApiClient.summoner_id` will have to be updated for each summoner
 ### ranked_match_history
 retrieves the last 10 ranked games stored by Riot; this is time sensitive and the number of games may dwindle as information is dropped from the servers
 ### recent_match_history
