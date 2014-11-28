@@ -29,4 +29,14 @@ change the region; note that summoner ids are region specific
 ### match_details
 returns specific information about a given match (requires the match id)
 ### champion_data
-returns champion data, like names, ids, recommended items, etc.
+returns champion data, like names, ids, recommended items, etc. Can input an id to retrieve just one relevant entry
+### rune_data
+returns rune data; Can input an id to retrieve just one relevant entry
+### mastery_data
+returns mastery data; Can input an id to retrieve just one relevant entry
+### item_data
+returns item data; Can input an id to retrieve just one relevant entry
+### summoner_spell_data
+returns summoner spell data; Can input an id to retrieve just one relevant entry
+### league_data
+returns all leagues that summoner_id is a member of (3v3, 5v5, solo)
