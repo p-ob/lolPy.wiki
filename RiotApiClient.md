@@ -9,7 +9,7 @@ Here I assume you have installed lolPy to \PythonXX\Lib\site-packages so that yo
 
 `client = RiotApiClient.RiotApiClient(key, "na") # instantiates RiotApiClient `  
 ` # now you can call any method in Client `  
-` player = client.search(False, "drunk7irishman") `  
+` player = client.search("drunk7irishman") `  
 ` matches = client.ranked_match_history() `
 
 # Methods
