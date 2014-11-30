@@ -16,6 +16,10 @@ Here I assume you have installed lolPy to \PythonXX\Lib\site-packages so that yo
 
 ### search
 searches for a summoner in `region`, or searches for up to 40 summoners. Note that other methods only work one summoner at a time, so `RiotApiClient.summoner` and `RiotApiClient.summoner_id` will have to be updated for each summoner
+### change_region
+change the region; note that summoner ids are region specific  
+### next
+cycles to the next summoner (retrieve using RiotApiClient.current_summoner)
 ### ranked_match_history
 retrieves the last 10 ranked games stored by Riot; this is time sensitive and the number of games may dwindle as information is dropped from the servers
 ### recent_match_history
@@ -24,8 +28,6 @@ retrieves the last 10 games, regardless of type. Same time sensitivity as above.
 retrieves all stats for ranked games in the form of champion statistics; also carries aggregate stats for all ranked games
 ### summary_stats
 retrieves all stats for all games, regardless of type. 
-### change_region
-change the region; note that summoner ids are region specific  
 ### match_details
 returns specific information about a given match (requires the match id)
 ### champion_data
