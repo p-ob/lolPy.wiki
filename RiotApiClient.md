@@ -19,7 +19,7 @@ searches for a summoner in `region`, or searches for up to 40 summoners. Note th
 ### change_region
 change the region; note that summoner ids are region specific  
 ### next
-cycles to the next summoner (retrieve using RiotApiClient.current_summoner)
+cycles to the next summoner (retrieve using `RiotApiClient.current_summoner`)
 ### ranked_match_history
 retrieves the last 10 ranked games stored by Riot; this is time sensitive and the number of games may dwindle as information is dropped from the servers
 ### recent_match_history
